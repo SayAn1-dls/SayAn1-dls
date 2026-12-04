@@ -171,14 +171,17 @@ Hi, I'm **Sayan Bhattacharya**. I build things that sit somewhere between machin
 </tr>
 </table>
 
+
 <sub>
 
 | Project | Live Demo | Tech Stack |
 |---|---|---|
 | **[Sentinel-X](https://github.com/SayAn1-dls/sentinel-x)** | [Live Demo](https://sentinel-x-sayan1-dls-projects.vercel.app/) | `Python` `React` `MongoDB` `ML` |
 | **[Travelo](https://github.com/SayAn1-dls/travelo_main.git)** | [Live Demo](https://travelo-app-bu4n.onrender.com/) | `JavaScript` `Node.js` |
-| **[Vyapar](https://github.com/SayAn1-dls/Vyapar)** | — | `Next.js` `FastAPI` `ML` |
+| **[Zovia](https://github.com/SayAn1-dls/Zovia.git)** | [Live Demo](https://zovia-chi.vercel.app/) | `Next.js` `React` `TypeScript` `Supabase` `PostgreSQL` `AI` |
+
 </sub>
+
 
 </div>
 
